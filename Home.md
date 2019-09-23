@@ -2,12 +2,15 @@ Welcome to the Meizu wiki!
 
 # Project tasks list
 
-- [x] Reverse engineered device communication protocol
-- [x] Reverse engineered internal  device configuration file
-- [ ] Reverse engineered detector setup sequence
-- [ ] Reverse engineered detector frame capture sequence
-- [ ] Reverse engineered Davinchy frame calibration  algorithms
-- [ ] Proof of concept programs  for test 
+- [x] Reverse engineering device communication protocol complete
+- [x] Reverse engineering internal  device configuration file complete
+- [ ] Reverse engineering detector setup sequence complete
+- [ ] Reverse engineering detector frame capture sequence complete
+- [ ] Reverse engineering DaVinchi frame calibration  algorithms complete
+- [ ] Writing FPD emulation layer for SBC ASUS Tinker Board 
+- [ ] Writing PC SW Library for full replace  Rayence DaVinci SDK  
+- [ ] Public knowing HW and SW issues in FPD Rayence  with fix
+- [ ] Public knowing security issues Rayence SW
 
 #  Сontent
 
