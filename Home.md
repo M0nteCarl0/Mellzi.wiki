@@ -11,5 +11,5 @@ Welcome to the Meizu wiki!
 
 #  Сontent
 
- * [Detector Communication protocol](https://github.com/M0nteCarl0/Meizu/wiki/Rayance--FPD-command--protocol)
- * [Detector Configuration files structures](https://github.com/M0nteCarl0/Meizu/wiki/Rayance-FPD-internal-configuration-file-description)
+ * [Detector Communication protocol](https://github.com/M0nteCarl0/Meizu/wiki/Rayence--FPD-command--protocol)
+ * [Detector Configuration files structures](https://github.com/M0nteCarl0/Meizu/wiki/Rayence-FPD-internal-configuration-file-description)
