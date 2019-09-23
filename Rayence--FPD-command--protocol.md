@@ -1,5 +1,5 @@
 
-Page with description Rayance Protocol
+Page with description Rayence Protocol
 
 **Table 1. Protocol Transport description**
 
